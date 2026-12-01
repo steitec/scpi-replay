@@ -4,7 +4,7 @@
 #
 #   docker run --rm -p 5025:5025 ghcr.io/steitec/scpi-replay
 #   docker run --rm -p 5025:5025 -v ./dmm.scpi.jsonl:/cassettes/cassette.scpi.jsonl:ro ghcr.io/steitec/scpi-replay
-FROM python:3.13-slim
+FROM python:3.15-slim
 LABEL org.opencontainers.image.source=https://github.com/steitec/scpi-replay \
       org.opencontainers.image.description="Replay recorded SCPI traffic as a stand-in instrument on a raw TCP socket" \
       org.opencontainers.image.licenses=MIT
